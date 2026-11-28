@@ -88,31 +88,44 @@ I work with **Unity**, **Unreal Engine**, and **Godot**, create terrain in **Gae
 
 | Area | Experience |
 | :--- | :--- |
-| **Game Development** | Unity, Unreal Engine, Godot, C#, and C++; developing games and publishing a game on VK Play |
+| **Game Development** | Unity, Unreal Engine and Godot; published [Tiny Swords: Kingdoms](https://github.com/Mr-friendly-Spy/TinySwords-Portfolio), a Godot 4 / GDScript RTS; developed the [Drone Scavenger](https://github.com/Mr-friendly-Spy/Drone-Scavenger) prototype with Unreal Engine Blueprints |
 | **Terrain & Design** | Terrain creation in Gaea; mockups and UML diagrams in Figma |
 | **Software Design** | OOP, organizing code into classes and modules, and documenting application structure |
 | **Tools & Automation** | Python utilities, document processing, web scraping, and contributions to a synthetic aerial imagery generator |
-| **Chatbots & Services** | Contributions to Market Mate; REST APIs, FastAPI, and SQLite |
+| **Chatbots & Services** | Team development of [Market Mate](https://github.com/Mr-friendly-Spy/Market_Mate-main), a Telegram bot for stock prices and ticker tracking; Python, telebot, SQLite and REST APIs |
+| **Data & Recommendations** | [Movie and game recommendation service](https://github.com/Mr-friendly-Spy/Summer_Practice_dedyaevegor_recommendation_system) with search filters, rating/price ranking, FastAPI and PostgreSQL |
 | **Infrastructure** | Linux, Docker and Docker Compose, VirtualBox, and VK Cloud services |
-| **Software Analysis** | Using Ghidra to explore software internals |
+| **Software Analysis** | Static and dynamic analysis in Ghidra; [crackme2025](https://github.com/Mr-friendly-Spy/crackme2025) documents runtime code recovery, decompilation and key reconstruction |
 
 <!-- ACHIEVEMENTS -->
 
 ## <img src="./assets/pixel/heading-milestones.svg" alt="04 / MILESTONES" height="29">
 
-- **Published [Tiny Swords: Kingdoms](https://vkplay.ru/play/game/tinyswords-kingdoms-49863/) on VK Play.**
-- **Contributed to team projects:** [open_air](https://github.com/EvgenieLebedev/open_air) for synthetic aerial imagery generation and the [Market Mate](https://github.com/Geeri45/Market_Mate) chatbot.
+- **Published [Tiny Swords: Kingdoms](https://vkplay.ru/play/game/tinyswords-kingdoms-49863/) on VK Play.** [Game portfolio](https://github.com/Mr-friendly-Spy/TinySwords-Portfolio) includes gameplay, a trailer and selected GDScript examples.
+- **Contributed to team projects:** [open_air](https://github.com/EvgenieLebedev/open_air) for synthetic aerial imagery generation and the [Market Mate](https://github.com/Geeri45/Market_Mate) chatbot, now also available with the [full project report](https://github.com/Mr-friendly-Spy/Market_Mate-main).
+- **Documented [Drone Scavenger](https://github.com/Mr-friendly-Spy/Drone-Scavenger):** an Unreal Engine prototype with Gaea terrain, gameplay demonstrations and development materials.
+- **Published a [crackme2025 analysis](https://github.com/Mr-friendly-Spy/crackme2025):** traced a redirected comparison function, recovered its runtime code and reconstructed the validation key in Ghidra.
 - **Built practical tools:** office automation utilities, a web scraper, a threat information exchange service, and a vulnerability catalog.
 
 <!-- PROJECTS -->
 
 ## <img src="./assets/pixel/heading-projects.svg" alt="05 / PROJECTS" height="29">
 
+**`RECENT PROJECTS`**
+
 | Project | What It Does | Stack / Focus |
 | :--- | :--- | :--- |
-| [![Tiny Swords: Kingdoms](./assets/pixel/project-tinyswords.svg)](https://vkplay.ru/play/game/tinyswords-kingdoms-49863/) | My game, published on VK Play | `Game Development` |
+| [![Market Mate](./assets/pixel/project-market-mate.svg)](https://github.com/Mr-friendly-Spy/Market_Mate-main) | Team-built Telegram bot for stock prices, ticker tracking and scheduled updates; source code and the full project report | `Python` · `telebot` · `SQLite` |
+| [![Drone Scavenger](./assets/pixel/project-drone-scavenger.svg)](https://github.com/Mr-friendly-Spy/Drone-Scavenger) | Scrap-collecting drone game prototype; gameplay demos, design documentation and the full presentation | `Unreal Engine 5` · `Blueprints` · `Gaea` |
+| [![crackme2025](./assets/pixel/project-crackme2025.svg)](https://github.com/Mr-friendly-Spy/crackme2025) | Reverse-engineering walkthrough of a Windows crackme: debugging, runtime code recovery, decompilation and key reconstruction | `Ghidra` · `Assembly` · `Windows` |
+| [![Tiny Swords: Kingdoms](./assets/pixel/project-tinyswords.svg)](https://github.com/Mr-friendly-Spy/TinySwords-Portfolio) | Portfolio of my RTS, published on [VK Play](https://vkplay.ru/play/game/tinyswords-kingdoms-49863/): gameplay, trailer and selected code excerpts | `Godot 4` · `GDScript` · `RTS` |
+| [![Recommendation System](./assets/pixel/project-recommendation.svg)](https://github.com/Mr-friendly-Spy/Summer_Practice_dedyaevegor_recommendation_system) | Search and rank movies and games by genre, year, rating and price, with a web interface and API | `Python` · `FastAPI` · `PostgreSQL` |
+
+**`TOOLS & TEAM PROJECTS`**
+
+| Project | What It Does | Stack / Focus |
+| :--- | :--- | :--- |
 | [![open_air](./assets/pixel/project-open-air.svg)](https://github.com/EvgenieLebedev/open_air) | Team project: generates synthetic aerial imagery from 3D tiles, with GPS EXIF metadata and trajectory exports | `Python` · `Flask` · `CesiumJS` |
-| [![Market Mate](./assets/pixel/project-market-mate.svg)](https://github.com/Geeri45/Market_Mate) | Team project: contributed to chatbot development | `Chatbots` |
 | [![ThreatExchange](./assets/pixel/project-threat-exchange.svg)](https://github.com/Mr-friendly-Spy/ThreatExchange) | REST service for exchanging threat information by MD5, with Docker deployment | `Python` · `FastAPI` · `SQLite` · `Docker` |
 | [![Office_Tweaks](./assets/pixel/project-office-tweaks.svg)](https://github.com/Mr-friendly-Spy/Office_Tweaks) | CLI utility for PDF/DOCX conversion, image compression, and file management | `Python` · `CLI` |
 | [![vulnerability-catalog](./assets/pixel/project-vulnerability.svg)](https://github.com/Mr-friendly-Spy/vulnerability-catalog) | Imports JSON feeds into SQLite and checks product versions against a vulnerability catalog | `Python` · `SQLite` · `SQL` |
@@ -144,4 +157,3 @@ I work with **Unity**, **Unreal Engine**, and **Godot**, create terrain in **Gae
 <br/>
 
 <img width="100%" src="./assets/pixel/footer-animated.svg" alt="From an idea to a working tool or a playable game."/>
-
