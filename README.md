@@ -166,7 +166,7 @@ I work with **Unity**, **Unreal Engine**, and **Godot**, create terrain in **Gae
 
   <br/>
 
-  <img width="100%" src="./assets/pixel/dev-room-animated.svg" alt="Egorik's animated pixel-art dev room with a code editor, a platform game, and a developer at work"/>
+  <img width="100%" src="./assets/pixel/dev-room-human-animated.svg" alt="Pixel-art human developer with glasses and headphones typing at two monitors, with animated code and a jumping game character"/>
 
 </div>
 
