@@ -152,6 +152,24 @@ I work with **Unity**, **Unreal Engine**, and **Godot**, create terrain in **Gae
 
 </div>
 
+<!-- COMMIT QUEST -->
+
+## <img src="./assets/pixel/heading-quest.svg" alt="07 / COMMIT QUEST" height="29">
+
+<div align="center">
+
+  <p>A year of contributions. One pixel at a time.</p>
+
+  <img width="100%" src="./assets/pixel/contribution-snake.svg" alt="A lime pixel snake collecting my GitHub contributions on a navy and cyan grid"/>
+
+  <p><sub>Built from my GitHub contribution calendar · Updated daily · Animation powered by <a href="https://github.com/Platane/snk">Platane/snk</a></sub></p>
+
+  <br/>
+
+  <img width="100%" src="./assets/pixel/dev-room-animated.svg" alt="Egorik's animated pixel-art dev room with a code editor, a platform game, and a developer at work"/>
+
+</div>
+
 <!-- FOOTER -->
 
 <br/>
