@@ -1,0 +1,53 @@
+name: Update Commit Quest
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/contribution-snake.yml'
+      - 'scripts/build-commit-quest.py'
+      - 'scripts/build-pixel-ui.cjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Animate the contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/snake.svg?color_snake=#a3e635&color_dots=#1e293b,#164e63,#0891b2,#22d3ee,#a3e635
+
+      - name: Apply the profile pixel theme
+        run: python3 scripts/build-commit-quest.py --snake dist/snake.svg
+
+      - name: Save the updated animation
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/pixel/contribution-snake.svg
+          if git diff --cached --quiet; then
+            echo 'Contribution animation is already up to date.'
+            exit 0
+          fi
+          git commit -m 'Refresh Commit Quest contribution animation'
+          git pull --rebase origin main
+          git push origin HEAD:main
