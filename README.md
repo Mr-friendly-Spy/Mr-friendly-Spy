@@ -147,7 +147,7 @@ I work with **Unity**, **Unreal Engine**, and **Godot**, create terrain in **Gae
 
   <br/><br/>
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mr-friendly-Spy&amp;bg_color=191919&amp;color=d4d4d0&amp;line=f4f4f0&amp;point=f4f4f0&amp;area=true&amp;area_color=747470&amp;hide_border=true&amp;custom_title=CONTRIBUTION%20ACTIVITY" alt="Mr-friendly-Spy's contribution activity"/>
+  <img width="100%" src="./assets/pixel/contribution-activity.svg" alt="Mr-friendly-Spy contribution activity over the last 30 days"/>
 
 
 </div>
