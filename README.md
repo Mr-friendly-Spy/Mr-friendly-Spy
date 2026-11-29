@@ -166,7 +166,12 @@ I work with **Unity**, **Unreal Engine**, and **Godot**, create terrain in **Gae
 
   <br/>
 
-  <img width="100%" src="./assets/pixel/dev-room-human-animated.svg" alt="Pixel-art human developer with glasses and headphones typing at two monitors, with animated code and a jumping game character"/>
+  <a href="https://giphy.com/stickers/transparent-5eLDrEaRGHegx2FeF2">
+    <img width="400" src="https://media4.giphy.com/media/5eLDrEaRGHegx2FeF2/giphy.gif" alt="Animated pixel-art developer wearing headphones and typing at a desktop computer — artwork by ArkusNexus"/>
+  </a>
+
+  <p><em>Still learning. Always building.</em></p>
+  <p><sub>Pixel animation by <a href="https://giphy.com/ArkusNexus/">ArkusNexus</a> · Shared via <a href="https://giphy.com/stickers/transparent-5eLDrEaRGHegx2FeF2">GIPHY</a></sub></p>
 
 </div>
 
