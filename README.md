@@ -169,12 +169,12 @@ I work with **Unity**, **Unreal Engine**, and **Godot**, create terrain in **Gae
 
   <br/>
 
-  <a href="https://giphy.com/stickers/transparent-5eLDrEaRGHegx2FeF2">
-    <img width="400" src="https://media4.giphy.com/media/5eLDrEaRGHegx2FeF2/giphy.gif" alt="Animated pixel-art developer wearing headphones and typing at a desktop computer — artwork by ArkusNexus"/>
+  <a href="./assets/pixel/developer-typing.gif">
+    <img width="400" src="./assets/pixel/developer-typing.gif" alt="A clean-shaven pixel-art developer typing at a desktop computer"/>
   </a>
 
   <p><em>Still learning. Always building.</em></p>
-  <p><sub>Pixel animation by <a href="https://giphy.com/ArkusNexus/">ArkusNexus</a> · Shared via <a href="https://giphy.com/stickers/transparent-5eLDrEaRGHegx2FeF2">GIPHY</a></sub></p>
+  <p><sub>Adapted from the <a href="https://giphy.com/stickers/transparent-5eLDrEaRGHegx2FeF2">original animation</a> by <a href="https://giphy.com/ArkusNexus/">ArkusNexus</a>.</sub></p>
 
 </div>
 
