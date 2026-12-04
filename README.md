@@ -49,6 +49,7 @@ I work with **Unity**, **Unreal Engine**, and **Godot**, create terrain in **Gae
 ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=for-the-badge&logo=cplusplus&logoColor=00599C)
 ![C#](https://img.shields.io/badge/C%23-0F172A?style=for-the-badge&logo=dotnet&logoColor=A78BFA)
 ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=3776AB)
+![Bash](https://img.shields.io/badge/Bash-0F172A?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
 
 **`GAME DEVELOPMENT / ENVIRONMENTS`**
 
@@ -63,6 +64,8 @@ I work with **Unity**, **Unreal Engine**, and **Godot**, create terrain in **Gae
 ![Flask](https://img.shields.io/badge/Flask-0F172A?style=for-the-badge&logo=flask&logoColor=FFFFFF)
 ![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=54B4E6)
 ![REST API](https://img.shields.io/badge/REST%20API-0F172A?style=for-the-badge)
+![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0F172A?style=for-the-badge&logo=plotly&logoColor=0891B2)
 
 **`CONTAINERS / CLOUD / VIRTUALIZATION`**
 
