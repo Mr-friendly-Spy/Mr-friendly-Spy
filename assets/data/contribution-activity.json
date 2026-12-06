@@ -2,13 +2,9 @@
   "username": "Mr-friendly-Spy",
   "source": "https://api.github.com/graphql",
   "date_basis": "UTC calendar dates; the last day may be incomplete",
-  "from": "2026-11-06",
-  "to": "2026-12-05",
+  "from": "2026-11-07",
+  "to": "2026-12-06",
   "days": [
-    {
-      "date": "2026-11-06",
-      "count": 0
-    },
     {
       "date": "2026-11-07",
       "count": 0
@@ -123,6 +119,10 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0
     }
   ]
